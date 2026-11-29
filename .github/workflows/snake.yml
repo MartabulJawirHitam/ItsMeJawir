@@ -66,6 +66,7 @@ jobs:
 
       - name: Generate trophy row
         uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        continue-on-error: true
         with:
           username: ${{ github.repository_owner }}
           file: dist/trophy.svg
@@ -73,7 +74,10 @@ jobs:
           max-cols: "7"
           margin-width: "6"
           no-frame: true
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # A personal access token avoids the user-profile lookup failure
+          # seen with the repository-scoped GITHUB_TOKEN. Add PROFILE_TOKEN
+          # as an Actions secret; GITHUB_TOKEN remains a fallback.
+          token: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Collect generated files
         run: |
@@ -87,4 +91,4 @@ jobs:
           build_dir: dist
           jekyll: false
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} 
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
