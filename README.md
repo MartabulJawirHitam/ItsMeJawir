@@ -81,7 +81,7 @@ const aboutMe = {
 ## Trophies
 
 <div align="center">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=MartabulJawirHitam&theme=tokyonight&no-frame=true&column=7&margin-w=6" alt="GitHub profile trophies"/>
+  <img width="95%" src="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/trophy.svg" alt="GitHub profile trophies"/>
 </div>
 
 ---
