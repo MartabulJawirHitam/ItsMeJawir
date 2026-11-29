@@ -1,54 +1,82 @@
-<div align="center">
+<!-- ═════════════════════════════  HERO  ═════════════════════════════ -->
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="MartabulAduhai — animated 3D banner" />
+</p>
 
-  <table border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td width="260" align="center" valign="middle">
-        <img src="https://github.com/BahlilCihuy/BahlilCihuy/blob/main/avatar.jpg" width="240" style="border-radius: 12px; box-shadow: 0 0 24px rgba(0,255,231,0.2);" alt="BahlilCihuy" />
-      </td>
-      <td width="460" valign="middle" style="padding-left: 20px;">
-        <h1 align="left">
-          <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=26&duration=4000&pause=1000&color=00FFE7&center=false&vCenter=true&random=false&width=440&lines=BahlilCihuy;Game+Modder+%26+Android+Dev;Self-taught+%7C+C%2B%2B+%7C+Kotlin;%F0%9F%87%AE%F0%9F%87%A9+Indonesia" alt="Typing SVG" />
-        </h1>
-        <p align="left">
-          <i>« built with curiosity, not a CS degree »</i>
-        </p>
-      </td>
-    </tr>
-  </table>
+<p align="center">
+  <img src="./assets/avatar.svg" width="240" alt="Profile photo" />
+</p>
 
-  <br/>
+<p align="center">
+  <a href="https://github.com/MartabulAduhai?tab=followers">
+    <img src="https://img.shields.io/github/followers/MartabulAduhai?label=Followers&style=for-the-badge&logo=github&color=8b5cf6&labelColor=1a1033" alt="Followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=MartabulAduhai&label=Profile%20Views&style=for-the-badge&color=22d3ee" alt="Profile views" />
+</p>
 
-  <h3>⚡ &nbsp; Tech</h3>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-  <p>
-    <img src="https://img.shields.io/badge/C%2B%2B-00FFE7?style=flat-square&logo=c%2B%2B&logoColor=0a0010" />
-    <img src="https://img.shields.io/badge/IL2CPP-FF00D9?style=flat-square&logo=unity&logoColor=white" />
-    <img src="https://img.shields.io/badge/ARM%20ASM-00FFE7?style=flat-square&logo=arm&logoColor=0a0010" />
-    <img src="https://img.shields.io/badge/Kotlin-7B2FFF?style=flat-square&logo=kotlin&logoColor=white" />
-    <img src="https://img.shields.io/badge/Jetpack%20Compose-00FFE7?style=flat-square&logo=jetpackcompose&logoColor=0a0010" />
-    <img src="https://img.shields.io/badge/Android-00C853?style=flat-square&logo=android&logoColor=white" />
-    <img src="https://img.shields.io/badge/Firebase-FF00D9?style=flat-square&logo=firebase&logoColor=white" />
-    <img src="https://img.shields.io/badge/JavaScript-FFE600?style=flat-square&logo=javascript&logoColor=0a0010" />
-    <img src="https://img.shields.io/badge/Git-00FFE7?style=flat-square&logo=git&logoColor=0a0010" />
-  </p>
+<!-- ═════════════════════════════  ABOUT  ═════════════════════════════ -->
+## 👾 About Me
 
-  <br/>
+```kotlin
+object MartabulAduhai {
+    val role      = listOf("Android Developer", "Web Developer")
+    val mobile    = listOf("Kotlin", "Jetpack Compose")
+    val web       = listOf("React", "JavaScript", "HTML", "CSS")
+    val scripting = listOf("Python")
+    val basedIn   = "Indonesia 🇮🇩"
 
-  <h3>📡 &nbsp; Activity</h3>
+    fun motto() = "Build it clean. Ship it fast. Keep learning."
+}
+```
 
-  <img src="https://github-readme-stats.vercel.app/api?username=BahlilCihuy&show_icons=true&theme=radical&bg_color=0a0010&title_color=00ffe7&text_color=c8d8e8&icon_color=ff00d9&border_color=ff00d9&border_radius=8" width="410" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BahlilCihuy&layout=compact&theme=radical&bg_color=0a0010&title_color=00ffe7&text_color=c8d8e8&border_color=ff00d9&border_radius=8" width="345" alt="Top Languages" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-  <br/><br/>
+<!-- ═════════════════════════════  STACK  ═════════════════════════════ -->
+## 🛠️ Tech Stack
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BahlilCihuy&theme=radical&background=0a0010&ring=00ffe7&fire=ff00d9&currStreakLabel=00ffe7&sideLabels=c8d8e8&dates=5a7080&border=ff00d9&border_radius=8" width="760" alt="Streak Stats" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,react,js,html,css,python,git,github,vscode&perline=11" alt="Tech stack" />
+  </a>
+</p>
 
-  <br/><br/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-  <img src="https://raw.githubusercontent.com/BahlilCihuy/BahlilCihuy/output/pacman-contribution-graph.svg" alt="pacman contribution graph" width="100%" />
+<!-- ═════════════════════════════  3D ACTIVITY  ═════════════════════════════ -->
+## 🧊 GitHub Activity in 3D
 
-  <br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+  </picture>
+</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0010,100:ff00d9&height=120&section=footer" width="100%"/>
+<!-- ═════════════════════════════  SNAKE  ═════════════════════════════ -->
+## 🐍 Contribution Snake
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg" />
+    <img src="./dist/github-snake.svg" width="100%" alt="Contribution snake" />
+  </picture>
+</p>
+
+<!-- ═════════════════════════════  CONNECT (opsional)  ═════════════════════════════
+     Hapus tanda komentar & ganti link-nya kalau mau menampilkan kontak:
+
+<p align="center">
+  <a href="mailto:EMAIL_KAMU"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/USERNAME_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/USERNAME_IG"><img src="https://img.shields.io/badge/Instagram-ec4899?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</p>
+-->
+
+<!-- ═════════════════════════════  FOOTER  ═════════════════════════════ -->
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by!" />
+</p>
