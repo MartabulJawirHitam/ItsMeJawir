@@ -28,9 +28,11 @@
   <img src="https://komarev.com/ghpvc/?username=MartabulJawirHitam&style=for-the-badge&color=818cf8&label=Profile+Views" alt="profile views counter"/>
 </div>
 
-About Me
-js
+---
 
+## About Me
+
+```js
 const aboutMe = {
   username: "MartabulJawirHitam",
   role: "Fullstack Developer",
@@ -40,19 +42,28 @@ const aboutMe = {
   askMeAbout: ["REST & GraphQL APIs", "clean architecture", "developer tooling"],
   motto: "ship small, ship often, learn fast"
 };
+```
 
-Tech Stack
+---
+
+## Tech Stack
+
 <div align="center">
 
-Frontend
+**Frontend**
+
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,figma&perline=6&theme=dark" alt="frontend skills"/>
 
-Backend & Tools
+**Backend & Tools**
+
 <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,postgres,mongodb,docker,git,githubactions&perline=9&theme=dark" alt="backend and tools skills"/>
 
 </div>
 
-GitHub Stats
+---
+
+## GitHub Stats
+
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=MartabulJawirHitam&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=a78bfa&text_color=e6edf3" alt="GitHub stats card"/>
   <br/>
@@ -65,12 +76,18 @@ GitHub Stats
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MartabulJawirHitam&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3" alt="top languages card"/>
 -->
 
-Trophies
+---
+
+## Trophies
+
 <div align="center">
   <img width="95%" src="https://github-profile-trophy.vercel.app/?username=MartabulJawirHitam&theme=tokyonight&no-frame=true&column=7&margin-w=6" alt="GitHub profile trophies"/>
 </div>
 
-My Gallery
+---
+
+## My Gallery
+
 <div align="center">
   <i>some of my favorite moments — photos get swapped from time to time</i>
 </div>
@@ -86,7 +103,10 @@ My Gallery
   </tr>
 </table>
 
-Contribution Garden
+---
+
+## Contribution Garden
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/github-snake.svg"/>
@@ -105,4 +125,4 @@ Contribution Garden
   <i>Thanks for stopping by — let's build something cool together.</i>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:818cf8,100:e879f9&height=130&section=footer" alt="aurora wave footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:818cf8,100:e879f9&height=130&section=footer" alt="aurora wave footer"/> 
