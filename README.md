@@ -1,11 +1,15 @@
 <!--
   ============================================================
-  PROFILE README — MartabulJawirHitam
-  1) Keep "avatar.svg" and the "assets/" folder next to this README.md.
-  2) Add .github/workflows/snake.yml to your repo, then run the
+  PROFILE README — MartabulJawirHitam (repo: ItsMeJawir)
+  1) This repo must stay PUBLIC, otherwise visitors can't see
+     the README, the photos, or the generated widgets.
+  2) Keep "avatar.svg" and the "assets/" folder next to this README.md.
+  3) Add .github/workflows/snake.yml to this repo, then run the
      workflow once from the Actions tab to generate the snake
-     and the 3D contribution graph.
-  3) To swap a gallery photo: upload your own image and change the
+     and the 3D contribution graph (they land in the "output" branch).
+  4) To show this README on your profile page, pin this repo:
+     profile -> "Customize your pins" -> select ItsMeJawir.
+  5) To swap a gallery photo: upload your own image and change the
      matching src below (assets/photo-1.jpg ... assets/photo-4.svg).
      Slots 3 and 4 are placeholders waiting for your photos.
   ============================================================
@@ -84,15 +88,15 @@ My Gallery
 
 Contribution Garden
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MartabulJawirHitam/MartabulJawirHitam/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MartabulJawirHitam/MartabulJawirHitam/output/github-snake.svg"/>
-  <img alt="snake devouring my contribution grid" src="https://raw.githubusercontent.com/MartabulJawirHitam/MartabulJawirHitam/output/github-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/github-snake.svg"/>
+  <img alt="snake devouring my contribution grid" src="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/github-snake.svg"/>
 </picture>
 
 <br/>
 
 <div align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/MartabulJawirHitam/MartabulJawirHitam/output/profile-aurora.svg" alt="isometric 3D contribution graph in aurora colors"/>
+  <img width="95%" src="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/profile-aurora.svg" alt="isometric 3D contribution graph in aurora colors"/>
 </div>
 
 <br/>
