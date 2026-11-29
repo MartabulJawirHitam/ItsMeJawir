@@ -1,8 +1,10 @@
 name: Generate profile widgets
 
-# Generates the contribution snake + the aurora 3D contribution graph,
-# then pushes everything to the "output" branch so the README can embed it.
-# Runs automatically every 12 hours, on every push to main, or manually.
+# Generates the contribution snake + the aurora 3D contribution graph
+# + the trophy row, then pushes everything to the "output" branch so
+# the README can embed it. The trophy is generated locally inside this
+# workflow, so it never depends on the rate-limited public trophy server.
+# Runs automatically every 12 hours, on every push to main/master, or manually.
 
 on:
   schedule:
@@ -11,6 +13,7 @@ on:
   push:
     branches:
       - main
+      - master
 
 permissions:
   contents: write
@@ -58,6 +61,20 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
+      - name: Prepare output folder
+        run: mkdir -p dist
+
+      - name: Generate trophy row
+        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        with:
+          username: ${{ github.repository_owner }}
+          file: dist/trophy.svg
+          theme: tokyonight
+          max-cols: "7"
+          margin-width: "6"
+          no-frame: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Collect generated files
         run: |
           find . -name "profile-aurora.svg" -not -path "./dist/*" -exec cp {} dist/ \;
@@ -70,4 +87,4 @@ jobs:
           build_dir: dist
           jekyll: false
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} 
