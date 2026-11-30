@@ -7,11 +7,15 @@
 
 <div align="center">
 
-  <img height="280" src="assets/anime-1.svg" alt="Anime character 1"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img width="250" src="avatar.svg" alt="Anime avatar with animated aurora rings"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="280" src="assets/anime-2.svg" alt="Anime character 2"/>
+  <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; width: 100%;">
+
+    <img src="assets/anime-1.svg" alt="Anime character 1" width="30%" style="max-width: 280px; min-width: 90px; height: auto;"/>
+
+    <img src="avatar.svg" alt="Anime avatar with animated aurora rings" width="30%" style="max-width: 250px; min-width: 100px; height: auto;"/>
+
+    <img src="assets/anime-2.svg" alt="Anime character 2" width="30%" style="max-width: 280px; min-width: 90px; height: auto;"/>
+
+  </div>
 
   <p>
     <img src="https://img.shields.io/badge/Specialty-Game_Modding-404040?style=for-the-badge&labelColor=000000" alt="Game Modding"/>
