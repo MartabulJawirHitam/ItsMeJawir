@@ -16,6 +16,4 @@
 
 </div>
 
-<br/>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=130&section=footer" alt="monochrome wave footer"/>
