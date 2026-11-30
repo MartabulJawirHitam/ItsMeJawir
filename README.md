@@ -115,12 +115,6 @@ I enjoy exploring game internals, experimenting with memory manipulation, develo
   <img width="68%" src="https://streak-stats.demolab.com?user=MartabulJawirHitam&hide_border=true&background=000000&ring=ffffff&fire=bfbfbf&currStreakLabel=ffffff&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=e5e5e5&dates=8c8c8c&excludeDaysLabel=8c8c8c" alt="GitHub streak stats"/>
 </div>
 
-<!-- Your repos don't expose language stats yet. After you push some code,
-     remove the comment markers around the line below to show your
-     top languages card next to the stats card:
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MartabulJawirHitam&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=ffffff&text_color=e5e5e5" alt="top languages card"/>
--->
-
 ---
 
 ## Trophies
