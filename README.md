@@ -117,11 +117,27 @@ I enjoy exploring game internals, experimenting with memory manipulation, develo
 
 ---
 
-## Trophies
+## Development Activity
 
-<div align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/trophy.svg" alt="GitHub profile trophies"/>
-</div>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=MartabulJawirHitam&bg_color=000000&color=ffffff&line=888888&point=ffffff&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Development Activity"
+  />
+</p>
+
+---
+
+## Contribution Snake
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/MartabulJawirHitam/ItsMeJawir/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
+</p>
 
 ---
 
