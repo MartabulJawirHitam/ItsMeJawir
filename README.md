@@ -1,15 +1,29 @@
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=210&section=header&text=Hi%20there%2C%20I%27m%20MartabulJawirHitam&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Fullstack%20Developer%20%7C%20from%20pixel%20to%20database&descSize=18&descAlignY=54&animation=fadeIn" alt="monochrome wave header"/>
 
-<div align="center">
-  <img width="250" src="avatar.svg" alt="anime avatar with animated aurora rings"/>
-  <br/>
-  <b>Turning ideas into products — one commit at a time.</b>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Focus-Fullstack_Dev-404040?style=for-the-badge&labelColor=000000" alt="focus badge"/>
-  <img src="https://img.shields.io/badge/Based_in-Indonesia-595959?style=for-the-badge&labelColor=000000" alt="location badge"/>
-  <img src="https://img.shields.io/badge/Open_to-Collaboration-737373?style=for-the-badge&labelColor=000000" alt="collaboration badge"/>
-  <img src="https://komarev.com/ghpvc/?username=MartabulJawirHitam&style=for-the-badge&color=595959&label=Profile+Views" alt="profile views counter"/>
-</div>
+<table width="100%">
+  <tr>
+    <td width="25%" align="center" valign="middle">
+      <img height="280" src="assets/anime-1.svg" alt="Anime character 1"/>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img width="250" src="avatar.svg" alt="anime avatar with animated aurora rings"/>
+      <br/>
+      <b>Turning ideas into products — one commit at a time.</b>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Focus-Fullstack_Dev-404040?style=for-the-badge&labelColor=000000" alt="focus badge"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Based_in-Indonesia-595959?style=for-the-badge&labelColor=000000" alt="location badge"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Open_to-Collaboration-737373?style=for-the-badge&labelColor=000000" alt="collaboration badge"/>
+      <br/><br/>
+      <img src="https://komarev.com/ghpvc/?username=MartabulJawirHitam&style=for-the-badge&color=595959&label=Profile+Views" alt="profile views counter"/>
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img height="280" src="assets/anime-2.svg" alt="Anime character 2"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -20,7 +34,7 @@ const aboutMe = {
   username: "MartabulJawirHitam",
   role: "Fullstack Developer",
   mission: "turning ideas into end-to-end products — from pixel to database",
-  dailyStack: ["TypeScript", "React", "Node.js", "PostgreSQL"],
+  dailyStack: ["TypeScript", "React", "Node.js", "PostgreSQL", "C#", "C++"],
   currentlyLearning: ["system design", "cloud architecture"],
   askMeAbout: ["REST & GraphQL APIs", "clean architecture", "developer tooling"],
   motto: "ship small, ship often, learn fast"
@@ -42,12 +56,17 @@ const aboutMe = {
 <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
 <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
 
-**Backend & Tools**
+**Backend & Programming Languages**
 
 <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
 <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp"/>
+<img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+
+**Database & Tools**
+
 <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
@@ -83,11 +102,6 @@ const aboutMe = {
 ---
 
 <img width="100%" src="assets/anime-banner.svg" alt="Stay Focus animated monochrome banner"/>
-
-<div align="center">
-  <img height="300" src="assets/anime-1.svg" alt="anime character 1 floating above an animated glow line"/>
-  <img height="300" src="assets/anime-2.svg" alt="anime character 2 floating above an animated glow line"/>
-</div>
 
 ---
 
