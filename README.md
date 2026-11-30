@@ -26,11 +26,9 @@
 
 ## About Me
 
-I'm a Full-Stack Developer from Indonesia who enjoys turning ideas into useful digital products—from designing the user interface to building the backend and database.
+Hi, I'm Martabul Jawir Hitam, a Full-Stack Developer from Indonesia. I enjoy creating digital products and bringing ideas to life, from the user interface to the backend.
 
-I work with technologies such as TypeScript, React, Next.js, Node.js, PostgreSQL, C#, and C++. I'm currently learning more about system design and cloud architecture, and I enjoy exploring clean architecture, APIs, and developer tools.
-
-I'm always excited to learn, build, and collaborate. My approach is simple: **ship small, learn fast, and keep improving.**
+I work with TypeScript, React, Next.js, Node.js, PostgreSQL, C#, and C++. Lately, I've been learning about system design and cloud architecture. I'm always open to learning new things and collaborating on interesting projects.
 
 ---
 
