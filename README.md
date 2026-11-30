@@ -26,19 +26,11 @@
 
 ## About Me
 
-```js
-const aboutMe = {
-  name: "Martabul Jawir Hitam",
-  username: "MartabulJawirHitam",
-  location: "Indonesia",
-  role: "Full-Stack Developer",
-  focus: "Building scalable and useful digital products",
-  dailyStack: ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "C#", "C++"],
-  currentlyLearning: ["System Design", "Cloud Architecture"],
-  interests: ["Clean Architecture", "REST & GraphQL APIs", "Developer Tooling"],
-  motto: "Ship small, learn fast, improve constantly"
-};
-```
+I'm a Full-Stack Developer from Indonesia who enjoys turning ideas into useful digital products—from designing the user interface to building the backend and database.
+
+I work with technologies such as TypeScript, React, Next.js, Node.js, PostgreSQL, C#, and C++. I'm currently learning more about system design and cloud architecture, and I enjoy exploring clean architecture, APIs, and developer tools.
+
+I'm always excited to learn, build, and collaborate. My approach is simple: **ship small, learn fast, and keep improving.**
 
 ---
 
