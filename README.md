@@ -7,19 +7,11 @@
 
 <div align="center">
 
-  <table>
-    <tr>
-      <td align="center" valign="middle" width="33%">
-        <img src="assets/anime-1.svg" width="100%" alt="Anime character 1"/>
-      </td>
-      <td align="center" valign="middle" width="34%">
-        <img src="avatar.svg" width="100%" alt="Anime avatar"/>
-      </td>
-      <td align="center" valign="middle" width="33%">
-        <img src="assets/anime-2.svg" width="100%" alt="Anime character 2"/>
-      </td>
-    </tr>
-  </table>
+  <img height="280" src="assets/anime-1.svg" alt="Anime character 1"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="250" src="avatar.svg" alt="Anime avatar with animated aurora rings"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="280" src="assets/anime-2.svg" alt="Anime character 2"/>
 
   <p>
     <img src="https://img.shields.io/badge/Specialty-Game_Modding-404040?style=for-the-badge&labelColor=000000" alt="Game Modding"/>
