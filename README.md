@@ -1,5 +1,5 @@
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=210&section=header&text=Hi%20there%2C%20I%27m%20MartabulJawirHitam&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Fullstack%20Developer%20%7C%20from%20pixel%20to%20database&descSize=18&descAlignY=54&animation=fadeIn" alt="monochrome wave header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=210&section=header&text=Hi%20there%2C%20I%27m%20MartabulJawirHitam&fontSize=36&fontColor=ffffff&animation=fadeIn" alt="Header"/> 
 
 <div align="center">
 
@@ -28,13 +28,15 @@
 
 ```js
 const aboutMe = {
+  name: "Martabul Jawir Hitam",
   username: "MartabulJawirHitam",
-  role: "Fullstack Developer",
-  mission: "turning ideas into end-to-end products — from pixel to database",
-  dailyStack: ["TypeScript", "React", "Node.js", "PostgreSQL", "C#", "C++"],
-  currentlyLearning: ["system design", "cloud architecture"],
-  askMeAbout: ["REST & GraphQL APIs", "clean architecture", "developer tooling"],
-  motto: "ship small, ship often, learn fast"
+  location: "Indonesia",
+  role: "Full-Stack Developer",
+  focus: "Building scalable and useful digital products",
+  dailyStack: ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "C#", "C++"],
+  currentlyLearning: ["System Design", "Cloud Architecture"],
+  interests: ["Clean Architecture", "REST & GraphQL APIs", "Developer Tooling"],
+  motto: "Ship small, learn fast, improve constantly"
 };
 ```
 
@@ -77,15 +79,15 @@ const aboutMe = {
 ## GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MartabulJawirHitam&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=bfbfbf&text_color=e5e5e5" alt="GitHub stats card"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MartabulJawirHitam&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=e5e5e5&icon_color=bfbfbf" alt="GitHub stats"/>
   <br/>
-  <img width="68%" src="https://streak-stats.demolab.com?user=MartabulJawirHitam&hide_border=true&background=000000&ring=ffffff&fire=bfbfbf&currStreakLabel=ffffff&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=e5e5e5&dates=8c8c8c&excludeDaysLabel=8c8c8c" alt="GitHub streak stats"/>
+  <img width="68%" src="https://streak-stats.demolab.com?user=MartabulJawirHitam&hide_border=true&background=000000&ring=ffffff&fire=bfbfbf&currStreakLabel=ffffff&sideLabels=e5e5e5&currStreakNum=ffffff&dates=8a8a8a" alt="GitHub streak stats"/>
 </div>
 
 <!-- Your repos don't expose language stats yet. After you push some code,
      remove the comment markers around the line below to show your
      top languages card next to the stats card:
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MartabulJawirHitam&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=ffffff&text_color=e5e5e5" alt="top languages card"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MartabulJawirHitam&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=ffffff&text_color=e5e5e5" alt="Top languages"/>
 -->
 
 ---
