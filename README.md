@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=210&section=header&text=MartabulJawirHitam&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Fullstack%20Developer%20%7C%20from%20pixel%20to%20database&descSize=18&descAlignY=54&animation=fadeIn" alt="monochrome wave header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=210&section=header&text=MartabulJawirHitam&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Game%20Modding%20%7C%20Reverse%20Engineering%20%7C%20Software%20Development&descSize=15&descAlignY=54&animation=fadeIn" alt="monochrome wave header"/>
 
 <div align="center">
 
@@ -9,12 +9,12 @@
   <img height="280" src="assets/anime-2.svg" alt="anime character 2"/>
 
   <br/>
-  <b>Turning ideas into products — one commit at a time.</b>
+  <b>Exploring game internals, modifying experiences, and building software.</b>
   <br/><br/>
 
-  <img src="https://img.shields.io/badge/Focus-Fullstack_Dev-404040?style=for-the-badge&labelColor=000000" alt="focus badge"/>
-  <img src="https://img.shields.io/badge/Based_in-Indonesia-595959?style=for-the-badge&labelColor=000000" alt="location badge"/>
-  <img src="https://img.shields.io/badge/Open_to-Collaboration-737373?style=for-the-badge&labelColor=000000" alt="collaboration badge"/>
+  <img src="https://img.shields.io/badge/Specialty-Game_Modding-404040?style=for-the-badge&labelColor=000000" alt="game modding badge"/>
+  <img src="https://img.shields.io/badge/Expertise-Reverse_Engineering-595959?style=for-the-badge&labelColor=000000" alt="reverse engineering badge"/>
+  <img src="https://img.shields.io/badge/Interest-Game_Development-737373?style=for-the-badge&labelColor=000000" alt="game development badge"/>
   <img src="https://komarev.com/ghpvc/?username=MartabulJawirHitam&style=for-the-badge&color=595959&label=Profile+Views" alt="profile views counter"/>
 
 </div>
@@ -23,19 +23,18 @@
 
 ## About Me
 
-Hi! I'm **MartabulJawirHitam**, a Fullstack Developer from Indonesia who enjoys building applications, exploring new technologies, and turning ideas into functional digital products.
+Hi! I'm **MartabulJawirHitam**, a Software Developer interested in Game Modding, Reverse Engineering, and Software Development.
 
-I focus on developing modern websites, desktop applications, and software solutions with clean architecture, performance, and usability in mind.
+I enjoy exploring game internals, experimenting with memory manipulation, developing custom modifications, and building tools that expand software capabilities.
 
 - **Name:** MartabulJawirHitam
-- **Role:** Fullstack Developer
-- **Location:** Indonesia
-- **Interests:** Web Development, Desktop Applications, Software Engineering
-- **Languages:** TypeScript, JavaScript, Python, C#, C++
-- **Currently Exploring:** System Design & Cloud Architecture
-- **Open to:** Collaboration and Interesting Projects
+- **Role:** Software Developer
+- **Specialization:** Game Modding & Reverse Engineering
+- **Interests:** Game Hacking, Memory Manipulation, Game Development, Desktop Applications
+- **Languages:** C++, C#, Python, TypeScript, JavaScript
+- **Currently Exploring:** Game Internals, Binary Analysis & Low-Level Programming
 
-> "Ship small, ship often, learn fast."
+> "Understand the system. Explore its limits. Build beyond them."
 
 ---
 
@@ -43,31 +42,27 @@ I focus on developing modern websites, desktop applications, and software soluti
 
 <div align="center">
 
-**Frontend**
+**Programming Languages**
 
+<img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
 
-**Backend & Programming Languages**
+**Game Modding & Reverse Engineering**
 
-<img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-<img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Reverse_Engineering-000000?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Reverse Engineering"/>
+<img src="https://img.shields.io/badge/Game_Modding-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Game Modding"/>
+<img src="https://img.shields.io/badge/Memory_Analysis-000000?style=for-the-badge&logo=proton&logoColor=white" alt="Memory Analysis"/>
+<img src="https://img.shields.io/badge/Windows_API-000000?style=for-the-badge&logo=windows&logoColor=white" alt="Windows API"/>
 
-**Database & Tools**
+**Development Tools**
 
-<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Visual_Studio-000000?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio"/>
 <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 
 </div>
 
@@ -118,7 +113,7 @@ I focus on developing modern websites, desktop applications, and software soluti
 <br/>
 
 <div align="center">
-  <i>Thanks for stopping by — let's build something cool together.</i>
+  <i>Thanks for stopping by — keep exploring, keep building.</i>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=130&section=footer" alt="monochrome wave footer"/>
