@@ -36,7 +36,7 @@ const aboutMe = {
   askMeAbout: ["REST & GraphQL APIs", "clean architecture", "developer tooling"],
   motto: "ship small, ship often, learn fast"
 };
-```
+``` 
 
 ## Tech Stack
 
