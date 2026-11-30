@@ -8,10 +8,10 @@
   <img src="assets/anime-2.svg" width="28%" alt="anime character 2"/>
 
   <p>
-    <img src="https://img.shields.io/badge/Specialty-Game_Modding-404040?style=for-the-badge&labelColor=000000" alt="game modding badge"/>
-    <img src="https://img.shields.io/badge/Expertise-Reverse_Engineering-595959?style=for-the-badge&labelColor=000000" alt="reverse engineering badge"/>
-    <img src="https://img.shields.io/badge/Interest-Game_Development-737373?style=for-the-badge&labelColor=000000" alt="game development badge"/>
-    <img src="https://komarev.com/ghpvc/?username=MartabulJawirHitam&style=for-the-badge&color=595959&label=Profile+Views" alt="profile views counter"/>
+    <img src="https://img.shields.io/badge/Specialty-Game_Modding-404040?style=flat-square&labelColor=000000" height="22" alt="game modding badge"/>
+    <img src="https://img.shields.io/badge/Expertise-Reverse_Engineering-595959?style=flat-square&labelColor=000000" height="22" alt="reverse engineering badge"/>
+    <img src="https://img.shields.io/badge/Interest-Game_Development-737373?style=flat-square&labelColor=000000" height="22" alt="game development badge"/>
+    <img src="https://komarev.com/ghpvc/?username=MartabulJawirHitam&style=flat-square&color=595959&label=Profile+Views" height="22" alt="profile views counter"/>
   </p>
 
 </div>
