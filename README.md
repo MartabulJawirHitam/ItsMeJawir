@@ -8,10 +8,6 @@
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img height="280" src="assets/anime-2.svg" alt="anime character 2"/>
 
-  <br/>
-  <b>Exploring game internals, modifying experiences, and building software.</b>
-  <br/><br/>
-
   <img src="https://img.shields.io/badge/Specialty-Game_Modding-404040?style=for-the-badge&labelColor=000000" alt="game modding badge"/>
   <img src="https://img.shields.io/badge/Expertise-Reverse_Engineering-595959?style=for-the-badge&labelColor=000000" alt="reverse engineering badge"/>
   <img src="https://img.shields.io/badge/Interest-Game_Development-737373?style=for-the-badge&labelColor=000000" alt="game development badge"/>
