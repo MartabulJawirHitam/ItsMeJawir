@@ -3,11 +3,11 @@
 
 <div align="center">
 
-  <img height="280" src="assets/anime-1.svg" alt="Anime character 1"/>
+  <img height="280" src="assets/anime-1.svg" alt="anime character 1"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img width="250" src="avatar.svg" alt="Profile avatar"/>
+  <img width="250" src="avatar.svg" alt="anime avatar with animated aurora rings"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="280" src="assets/anime-2.svg" alt="Anime character 2"/>
+  <img height="280" src="assets/anime-2.svg" alt="anime character 2"/>
 
   <br/>
 
@@ -17,9 +17,6 @@
 
   <img src="https://img.shields.io/badge/Focus-Fullstack_Dev-404040?style=for-the-badge&labelColor=000000" alt="focus badge"/>
   <img src="https://img.shields.io/badge/Based_in-Indonesia-595959?style=for-the-badge&labelColor=000000" alt="location badge"/>
-
-  <br/><br/>
-
   <img src="https://img.shields.io/badge/Open_to-Collaboration-737373?style=for-the-badge&labelColor=000000" alt="collaboration badge"/>
   <img src="https://komarev.com/ghpvc/?username=MartabulJawirHitam&style=for-the-badge&color=595959&label=Profile+Views" alt="profile views counter"/>
 
