@@ -1,5 +1,5 @@
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=210&section=header&text=Hi%20there%2C%20I%27m%20MartabulJawirHitam&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Fullstack%20Developer%20%7C%20from%20pixel%20to%20database&descSize=18&descAlignY=54&animation=fadeIn" alt="monochrome wave header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:333333&height=210&section=header&text=MartabulJawirHitam&fontSize=36&fontColor=ffffff&fontAlignY=32&desc=Fullstack%20Developer%20%7C%20from%20pixel%20to%20database&descSize=18&descAlignY=54&animation=fadeIn" alt="monochrome wave header"/>
 
 <div align="center">
 
