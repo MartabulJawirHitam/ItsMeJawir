@@ -4,7 +4,7 @@
 <div align="center">
 
   <img src="assets/anime-1.svg" width="28%" alt="anime character 1"/>
-  <img src="avatar.svg" width="28%" alt="anime avatar with animated aurora rings"/>
+  <img src="avatar.svg" width="28%" align="top" alt="anime avatar with animated aurora rings"/>
   <img src="assets/anime-2.svg" width="28%" alt="anime character 2"/>
 
   <p>
